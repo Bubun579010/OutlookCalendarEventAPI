@@ -1,0 +1,6 @@
+@OutlookCalendarEventAPI_HostAddress = http://localhost:5250
+
+GET {{OutlookCalendarEventAPI_HostAddress}}/weatherforecast/
+Accept: application/json
+
+###
