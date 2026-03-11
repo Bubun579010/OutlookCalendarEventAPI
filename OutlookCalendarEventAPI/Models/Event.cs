@@ -41,6 +41,8 @@
         public EventDateTime end { get; set; }
         public GraphLocation location { get; set; }
         public List<GraphAttendee>? attendees { get; set; }
+        public bool isOnlineMeeting { get; set; } = true;
+        public string onlineMeetingProvider { get; set; } = "teamsForBusiness";
     }
 
     public class GraphBody
@@ -76,8 +78,13 @@
         public EventDateTime end { get; set; }
         public GraphLocation location { get; set; }
         public List<GraphAttendee>? attendees { get; set; }
+        public GraphOnlineMeeting onlineMeeting { get; set; }
     }
 
+    public class GraphOnlineMeeting
+    {
+        public string joinUrl { get; set; }
+    }
     public class GraphEventListResponse
     {
         public List<GraphEventResponse> value { get; set; }
